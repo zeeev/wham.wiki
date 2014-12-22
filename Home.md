@@ -47,7 +47,7 @@ If you get an error while downloading wham try https:
 ```
 git clone --recursive https://github.com/jewmanchue/wham.git
 cd wham
-git checkout v1.5.0
+git checkout v1.7.0
 make
 ```
 
