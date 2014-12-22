@@ -39,7 +39,7 @@ After dependency installation, clone the git repository with the following comma
 ```
 git clone --recursive git@github.com:jewmanchue/wham.git
 cd wham
-git checkout v1.5.0
+git checkout v1.7.0
 make
 ```
 If you get an error while downloading wham try https:
