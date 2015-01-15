@@ -69,7 +69,7 @@ git name-rev --tags --name-only $(git rev-parse HEAD)
 ### WHAM input
 
 WHAM uses soft clipping information and supplementary alignments provided by mapping software. 
-We recommend that you use [BWA mem](http://bio-bwa.sourceforge.net) for accurate structural variant calls.  BAM files must be
+We recommend that you use [BWA mem](http://bio-bwa.sourceforge.net) for accurate structural variant calls.  The input BAM files must be
 sorted, duplicates marked or removed and the BAM files need to be indexed.  The sorted
 BAM files need to have the HD:SO tag, this is provided by samtools 0.19 or later.  
 
