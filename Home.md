@@ -22,6 +22,14 @@ Currently we are preparing the WHAM manuscript.  If you would like to use and ci
 
 WHAM builds in two simple steps... assuming that you have the dependencies.  Most linux environments have cmake, and OpenMP the two requirements for WHAM.  If an install fails you might have to install a few libraries. 
 
+### Fast and dirty install
+```
+git clone --recursive https://github.com/jewmanchue/wham.git
+cd wham
+git checkout v1.7.0
+make
+```
+
 #### Dependencies
 
 For classification of SV variant types **(OPTIONAL)**, a python distribution with the scikit-learn and argparse packages are required. These come standard with the Anaconda release of python, which can be obtained here:
@@ -233,6 +241,5 @@ The format field is comprised of six colon-delimited fields.
 ####RD:
   The number of reads covering the individual at POS after filtering
   
-
 
 
