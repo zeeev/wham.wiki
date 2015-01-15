@@ -24,7 +24,7 @@ WHAM builds in two simple steps... assuming that you have the dependencies.  Mos
 
 #### Dependencies
 
-For classification of SV variant types, a python distribution with the scikit-learn and argparse packages are rquired. These come standard with the Anaconda release of python, which can be obtained here:
+For classification of SV variant types **(OPTIONAL)**, a python distribution with the scikit-learn and argparse packages are rquired. These come standard with the Anaconda release of python, which can be obtained here:
 
 http://continuum.io/downloads
 
