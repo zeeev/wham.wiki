@@ -28,7 +28,7 @@ For classification of SV variant types **(OPTIONAL)**, a python distribution wit
 
 http://continuum.io/downloads
 
-If you want to continue with your current python distribution use the following commands **(NOTE: requires Python (>= 2.6 or >= 3.3), NumPy (>= 1.6.1), SciPy (>= 0.9) **:
+If you want to continue with your current python distribution use the following commands **(NOTE: requires Python (>= 2.6 or >= 3.3), NumPy (>= 1.6.1), SciPy (>= 0.9)**:
 
 ```
 pip install -U numpy scipy scikit-learn argparse
