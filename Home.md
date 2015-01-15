@@ -88,7 +88,9 @@ option  : r <STRING> -- a genomic region in the format "seqid:start-end"
 option  : x <INT>    -- set the number of threads, otherwise max
 option  : e <STRING> -- a bedfile that defines regions to score
 
-Version 0.0.1 ; Zev Kronenberg; zev.kronenberg@gmail.com
+Version: v1.7.0-dirty
+Contact: zev.kronenberg [at] gmail.com
+Notes  : -If you find a bug, please open a report on github!
 ```
 
 #### Running on test data
@@ -241,5 +243,4 @@ The format field is comprised of six colon-delimited fields.
 ####RD:
   The number of reads covering the individual at POS after filtering
   
-
 
